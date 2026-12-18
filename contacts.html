@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Онлайн-бронирование рабочего места в коворкинге CodeSpace. Адрес, телефон и схема проезда.">
+  <title>Аренда рабочего места и контакты — CodeSpace</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        <span>CodeSpace</span>
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="services.html" class="nav-link">Тарифы</a>
+        <a href="contacts.html" class="nav-link active">Аренда и контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Аренда рабочего места</h1>
+        <p>Оставьте заявку — администратор подготовит пропуск и рабочее место к вашему приходу.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contacts-layout">
+        <div class="contact-info">
+          <h2>Контактная информация</h2>
+          <ul class="contact-list">
+            <li><strong>Адрес:</strong> г. Ростов-на-Дону, пр-т Буденновский, 60, БЦ «Гедон», 4 этаж</li>
+            <li><strong>Телефон:</strong> <a href="tel:+78632004512">+7 (863) 200-45-12</a></li>
+            <li><strong>Email:</strong> <a href="mailto:hello@codespace-cowork.ru">hello@codespace-cowork.ru</a></li>
+            <li><strong>Telegram-бот:</strong> @codespace_rostov_bot</li>
+            <li><strong>Режим работы:</strong> Резиденты — 24/7; гостевой ресепшн — ежедневно с 09:00 до 21:00</li>
+          </ul>
+          <div class="info-box">
+            <h3>Как нас найти?</h3>
+            <p>Вход со стороны Буденновского проспекта, центральный лифт на 4 этаж. Для резидентов с автомобилями предусмотрена подземная парковка (300 ₽/сутки).</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Заявка на бронирование</h2>
+          <form id="bookingForm" novalidate>
+            <div class="form-group">
+              <label for="userName">Ваше имя или название команды *</label>
+              <input type="text" id="userName" name="userName" placeholder="Например: Алексей Иванов" required>
+              <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="userPhone">Телефон или Telegram *</label>
+              <input type="tel" id="userPhone" name="userPhone" placeholder="+7 (900) 123-45-67" required>
+              <span class="error-msg" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="tariffSelect">Выберите тариф *</label>
+              <select id="tariffSelect" name="tariffSelect">
+                <option value="free">Бесплатный пробный день</option>
+                <option value="hour">Тариф «Часовой» (350 ₽/час)</option>
+                <option value="day">Тариф «День» (1 400 ₽/день)</option>
+                <option value="month">Фикс-место на месяц (16 500 ₽/мес)</option>
+                <option value="team">Смарт-офис для команды (от 48 000 ₽/мес)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="startDate">Желаемая дата старта *</label>
+              <input type="date" id="startDate" name="startDate" required>
+              <span class="error-msg" id="dateError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Отправить заявку</button>
+            <div class="form-success" id="formSuccess" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Коворкинг-центр «CodeSpace». Все права защищены.</p>
+      <p>г. Ростов-на-Дону, пр-т Буденновский, 60 • Круглосуточно 24/7</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
